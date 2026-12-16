@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>NeoMount</title>
         <item>
+            <title>1.10.13</title>
+            <pubDate>Wed, 16 Dec 2026 11:25:41 +0800</pubDate>
+            <link>https://github.com/RoperYoung/NeoMount-for-Mac</link>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.10.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"></head><body><h2>NeoMount 1.10.13</h2><section lang="zh-Hans"><h3>简体中文</h3><ul><li>浏览 SMB、WebDAV、FTP 或 SFTP 目录时，如果没有填写密码，也没有可沿用的已存密码，NeoMount 会先提示输入。即使访达已经挂载 SMB 共享，浏览时仍需单独登录。</li><li>浏览失败后，可以在当前窗口重新输入密码。选择目录后，密码会带回表单，保存连接时才会存储。取消浏览会保留原表单。</li><li>SMB 访客、匿名 FTP 和公开 WebDAV 可选择无密码浏览。SFTP 需要密码，NFS 无需密码。</li></ul></section>
+<section lang="en"><h3>English</h3><ul><li>When you browse SMB, WebDAV, FTP or SFTP folders, NeoMount prompts for a password if you haven’t entered one and no matching password is saved. Browsing SMB shares uses a separate login even when Finder is connected.</li><li>If browsing fails, you can re-enter the password in the same window. Choosing folders fills in the connection form. The password is stored only when you save the connection. Cancel to leave the form unchanged.</li><li>Choose to browse without a password for SMB guest access, anonymous FTP or public WebDAV folders. SFTP requires a password. NFS skips the prompt.</li></ul></section></body></html>
+]]></description>
+            <enclosure url="https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.13/NeoMount-1.10.13-arm64.dmg" length="36926245" type="application/octet-stream" sparkle:edSignature="4EX6JAyAGd63tb+BXQXsGp9iQwcDYZztLprqj6CfoNJRNSWrsmOEPSnG9kUH1tJjZQZNCC6eivzKOagufWB1Cw=="/>
+        </item>
+        <item>
             <title>1.10.12</title>
             <pubDate>Wed, 16 Dec 2026 11:02:18 +0800</pubDate>
             <link>https://github.com/RoperYoung/NeoMount-for-Mac</link>
@@ -31,56 +44,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.11/NeoMount-1.10.11-arm64.dmg" length="36659413" type="application/octet-stream" sparkle:edSignature="PQMBp1/K3B2wkCMLveb+E/DjUoUI26GIjpVqlyf6HsijbPFvkwwj9Ja6YmkBxfSaRevjHPTeFo56EnYcRzmFAg=="/>
         </item>
-        <item>
-            <title>1.10.10</title>
-            <pubDate>Sun, 22 Nov 2026 14:09:30 +0800</pubDate>
-            <link>https://github.com/RoperYoung/NeoMount-for-Mac</link>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.10.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!doctype html><html lang="zh-CN"><meta charset="utf-8"><body>
-<section lang="zh-CN"><h2>NeoMount 1.10.10</h2>
-<h3>1.10.10 更新</h3><ul>
-<li>「添加连接」按钮的右边缘与下方搜索框及卡片对齐。展开和收起侧栏时，右边距都保持一致。</li>
-<li>修正独立版的更新安装器配置。安装本版后，后续更新将使用 Sparkle 为非沙盒应用提供的安装方式。</li>
-</ul>
-<h3>1.10.9 界面调整</h3><ul>
-<li>菜单栏面板的底色现在与主窗口一致，包括顶部小尖角。切换浅色或深色外观时，整个面板会一起切换。</li>
-<li>侧栏收起按钮与右侧搜索框、设置卡片的左边缘对齐，展开和收起侧栏时都对齐。展开时，NeoMount 标志和名称比以前更大。</li>
-</ul>
-<h3>从 1.10.7 升级时也能用到的 1.10.8 功能</h3><ul>
-<li>可以按名称或服务器地址搜索连接，也可以按连接状态或协议筛选。侧栏可收起为图标，偏好设置在主窗口右侧打开，连接表单使用与设置卡片相同的底色。</li>
-<li>偏好设置新增启动自动挂载总开关。开启后，NeoMount 会尝试挂载各自启用了启动自动连接的服务。手动暂停的连接仍保持暂停。</li>
-<li>后台发现新版本时，菜单栏面板和偏好设置会显示提醒。允许系统通知后，点击通知即可查看更新说明。</li>
-<li>手动退出时，正在进行的连接、断开、保存、导入或导出可能中断。空闲时退出仍会正常卸载 FTP 和 SFTP 磁盘。</li>
-</ul>
-<p>如果旧版提示「连接到安装程序时出现错误」，请正常退出 NeoMount，打开本次发布的 DMG，将 NeoMount 拖入「应用程序」并选择替换，然后重新打开。已有连接配置会保留。使用 1.10.7 时，请从 Mac 菜单栏的 NeoMount 图标选择「… → 检查更新…」，再按提示安装并重启。如果已从旧版偏好设置发起更新，且点击安装后没有反应，请关闭偏好设置，再点一次「安装并重启应用」。</p>
-<p>适用于运行 macOS 13 或更高版本的 Apple Silicon Mac。应用与 DMG 均已通过 Apple 公证。</p></section>
-<section lang="en"><h2>English</h2>
-<h3>New in 1.10.10</h3><ul>
-<li>The right edge of Add Connection lines up with the search field and cards below, whether the sidebar is expanded or collapsed.</li>
-<li>Fixed the installer configuration for the direct-download edition. Once this version is installed, future updates use Sparkle’s installer for non-sandboxed apps.</li>
-</ul>
-<h3>Interface changes in 1.10.9</h3><ul>
-<li>The menu bar panel now matches the main window in light and dark appearances, all the way to the arrow at the top.</li>
-<li>The sidebar toggle lines up with the left edge of the search field and settings cards in both sidebar positions. The expanded sidebar has a larger NeoMount icon and name.</li>
-</ul>
-<h3>Also included for people upgrading from 1.10.7</h3><ul>
-<li>Version 1.10.8 added search by name or server address and filters for connection status and protocol. Collapse the sidebar to icons or open Preferences in the right pane. Connection forms use the same card background as Preferences.</li>
-<li>A global startup switch controls automatic mounting. Each service also needs its own startup option enabled. Manually paused connections stay paused.</li>
-<li>Background update checks show available releases in the menu bar panel and Preferences. If you allow macOS notifications, click one to open the release notes.</li>
-<li>Quitting manually can interrupt a connection, disconnection, save, import, or export. Quitting while idle still unmounts FTP and SFTP drives normally.</li>
-</ul>
-<p>If an earlier version reports an error connecting to the installer, quit NeoMount, open the DMG from this release, drag NeoMount into Applications, choose Replace, and reopen it. Your saved connections are retained. On 1.10.7, click the NeoMount icon in the Mac menu bar and choose … → Check for Updates… to install and relaunch. If you started the update from Preferences and the install button appears to do nothing, close NeoMount’s Preferences and click Install and Relaunch again.</p>
-<p>For Apple Silicon Macs running macOS 13 or later. Both the app and disk image are notarized by Apple.</p></section>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.10/NeoMount-1.10.10-arm64.dmg" length="36604431" type="application/octet-stream" sparkle:edSignature="SOIQ1Eze1IxezpNwBbSVVUWUAPjO/sMHxnau7ptBN3ZphZuhFZ58Ky5NnN/yr1IficfjH5ohnemne1wR6ALIDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rAeMuGgNWB+jl4WlDJGKwiQKsB/Ze1E7X/uAmOryxZM7cq0XmbWNP6jvP00+NujYyURI9oJU9UnOoYk7Cq85BQ==
-length: 10941
+edSignature: zj7ouLJXrrp+2O99TkxsotN58CpSL6aIpEN94rLH4Oi5vREueHnuGVg2wnwvDfVhuCh8HGbLSyybij9QROHIDw==
+length: 7931
 -->

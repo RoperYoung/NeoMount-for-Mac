@@ -4,13 +4,13 @@
 <h1 align="center">NeoMount</h1>
 <p align="center">把网络磁盘放进菜单栏。</p>
 <p align="center">
-  <a href="https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.12/NeoMount-1.10.12-arm64.dmg"><strong>下载 NeoMount 1.10.12（34）</strong></a> ·
+  <a href="https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.13/NeoMount-1.10.13-arm64.dmg"><strong>下载 NeoMount 1.10.13（35）</strong></a> ·
   <a href="https://github.com/RoperYoung/NeoMount-for-Mac/releases">版本记录</a> ·
   <a href="README.en.md">English</a>
 </p>
 <p align="center">macOS 13+ · Apple Silicon · 免费使用 · 中英文界面</p>
 
-把 NAS、共享文件夹和远程服务器放在一起管理。现在可以一次勾选多个目录，在访达里分别打开。关掉主窗口，NeoMount 仍留在菜单栏。
+把 NAS、共享文件夹和远程服务器放在一起管理。点「浏览」时可按提示补填密码，再一次勾选多个目录，在访达里分别打开。关掉主窗口，NeoMount 仍留在菜单栏。
 
 ### 完整管理窗口
 
@@ -38,7 +38,7 @@
 
 #### 一次挂载多个目录
 
-1. 点击「添加连接」，选择协议，填写主机和所需的账号、密码。**「挂载路径」可以先留空**，点「浏览」查看可选目录。已知起始路径时，也可先填入再浏览。
+1. 点击「添加连接」，选择协议，填写主机和所需的用户名。**「挂载路径」可以先留空**，点「浏览」查看可选目录。已知起始路径时，也可先填入再浏览。
 2. 勾选同一服务器、同一账号下的目录。点右侧箭头进入子目录，返回上一级或筛选时会保留勾选。要挂载正在浏览的目录，勾选「当前目录」。
 3. 在「已选」核对完整路径，点 × 取消不需要的项，再点「选择」。标有「已有连接」的目录不能重复添加，但仍可进入下一级。
 4. 多选时可填写「名称前缀」，留空则使用文件夹名，重名会自动编号。点「保存并连接」开始分别挂载，或点「仅保存」稍后再连。
@@ -47,13 +47,21 @@
 
 每个目录都是独立连接，可分别断开、重试、编辑或移除。NeoMount 会为每条连接单独保存填写的密码，之后修改其中一条不会影响其他连接。编辑已有连接时只选一个目录。
 
+#### 浏览时如何填写密码
+
+浏览 SMB、WebDAV、FTP 或 SFTP 时，如果密码栏为空，且当前连接没有可沿用的已存密码，NeoMount 会先提示输入密码。服务器允许免密访问时，SMB、WebDAV 和 FTP 可选择不输入密码继续。SFTP 请先填写用户名，浏览时需要密码。NFS 不会提示。
+
+即使访达已连接 SMB 共享，浏览时也会单独登录。浏览失败后可点「重新输入密码」。切换账号成功后需重新勾选目录。
+
+点「选择」后，本次输入的密码会带回连接表单，保存连接时才会存入本机。点「取消」会保留表单原有内容。
+
 #### 各协议能浏览哪些目录
 
 | 协议 | 浏览和挂载 |
 | --- | --- |
-| SMB | 留空或先解析 <code>smb://nas.local</code>，点「浏览」列出可见共享。可跨共享勾选文件夹。账号留空时尝试访客访问。保存前需选定或填写共享名，服务器根目录不能挂载。 |
+| SMB | 留空或先解析 <code>smb://nas.local</code>，点「浏览」列出可见共享。可跨共享勾选文件夹。用户名留空时可选择访客访问。保存前需选定或填写共享名，服务器根目录不能挂载。 |
 | WebDAV | 默认从 <code>/</code> 开始。若服务有专用入口，请先输入对应路径，例如 <code>/dav</code>。支持 HTTPS 和自定义端口。 |
-| FTP | 从服务器开放的根目录开始。支持匿名访问的服务器可留空账号和密码。FTP 以明文传输，敏感文件建议使用 SFTP 或 HTTPS WebDAV。 |
+| FTP | 从服务器开放的根目录开始。若服务器支持匿名访问，留空用户名，在提示中选择匿名访问。FTP 以明文传输，敏感文件建议使用 SFTP 或 HTTPS WebDAV。 |
 | SFTP | 需要用户名和密码，暂不支持选择 SSH 私钥。首次浏览或连接时请核对 SSH 主机指纹。账号无法列出根目录时，可以直接输入有权访问的路径。 |
 | NFS | 无需账号密码。只能选择服务器公布的导出项，不能逐层浏览。服务器不允许查询或列表中缺少目标时，请手动输入导出路径。 |
 
@@ -79,7 +87,7 @@
 
 ### 安装
 
-1. [下载 DMG](https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.12/NeoMount-1.10.12-arm64.dmg)，打开后将 **NeoMount** 拖到 **Applications（应用程序）**。
+1. [下载 DMG](https://github.com/RoperYoung/NeoMount-for-Mac/releases/download/v1.10.13/NeoMount-1.10.13-arm64.dmg)，打开后将 **NeoMount** 拖到 **Applications（应用程序）**。
 2. 在应用程序文件夹中打开 NeoMount，添加你的服务器。
 3. 如需登录 Mac 后自动挂载，在偏好设置中开启登录启动和「启动后自动挂载已连接的服务」，并为所需的连接开启「软件启动时自动连接」。
 
